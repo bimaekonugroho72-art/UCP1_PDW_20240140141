@@ -1,0 +1,30 @@
+<div class="container">
+    <h2>Form Pemesanan Online</h2>
+    <form id="orderForm">
+        <label>Nama Pelanggan:</label>
+        <input type="text" id="nama" required>
+
+        <label>Nomor Telepon:</label>
+        <input type="text" id="telepon" required>
+
+        <label>Alamat Pengiriman:</label>
+        <input type="text" id="alamat" required>
+
+        <label>Jenis Produk:</label>
+        <div class="radio-group">
+            <input type="radio" name="jenis" value="Makanan" checked> Makanan
+            <input type="radio" name="jenis" value="Minuman"> Minuman
+        </div>
+
+        <label>Nama Menu:</label>
+        <input type="text" id="menu" required>
+
+        <label>Jumlah Pesanan:</label>
+        <input type="text" id="jumlah" required>
+
+        <label>Tanggal Pemesanan:</label>
+        <input type="date" id="tanggal" required>
+
+        <button type="submit">Kirim Pesanan</button>
+    </form>
+</div>

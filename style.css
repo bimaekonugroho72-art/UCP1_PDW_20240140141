@@ -1,0 +1,83 @@
+/* style.css */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f4f7f6;
+    margin: 0;
+    padding: 0;
+}
+
+nav {
+    background-color: #d35400; /* Warna Oranye Savora */
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    margin: 0 15px;
+}
+
+.container {
+    max-width: 600px; /* Membatasi lebar agar form tidak terlalu melar */
+    margin: 30px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+h2 {
+    text-align: center;
+    color: #d35400;
+    margin-bottom: 25px;
+}
+
+/* Merapikan Form */
+form {
+    display: flex;
+    flex-direction: column; /* Membuat input berjejer ke bawah */
+}
+
+label {
+    font-weight: bold;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    color: #333;
+}
+
+input[type="text"], 
+input[type="date"], 
+select {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+/* Khusus Radio Button agar tidak ke bawah sendiri */
+.radio-group {
+    margin: 10px 0;
+}
+
+.radio-group input {
+    margin-right: 5px;
+}
+
+button {
+    background-color: #e67e22;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    margin-top: 25px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #d35400;
+}
